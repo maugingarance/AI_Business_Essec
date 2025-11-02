@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Streamlit: 01_Accueil.py",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "args": ["run", "01_Accueil.py", "--server.port", "8501", "--server.address", "0.0.0.0"],
+      "console": "integratedTerminal"
+    }
+  ]
+}

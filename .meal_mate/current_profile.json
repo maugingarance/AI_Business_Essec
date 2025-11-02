@@ -1,0 +1,11 @@
+{
+  "sex": "Femme",
+  "age": 24,
+  "height_cm": 169.0,
+  "weight_kg": 60.0,
+  "activity": "Léger",
+  "program": "Perte",
+  "kg_delta": 8.0,
+  "pace": 0.5,
+  "target_kcal": 1341.0
+}
